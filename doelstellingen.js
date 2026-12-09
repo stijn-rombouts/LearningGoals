@@ -3821,7 +3821,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Datacenter stuff / Openstack",
       "subject": "Linux Network Services - Fase 2",
       "bewijs": `<div class='space-y-6'>
@@ -3970,7 +3970,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Datacenter stuff / Openstack",
       "subject": "Linux Network Services - Fase 2",
       "bewijs": `<div class='space-y-6'>
@@ -4119,7 +4119,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Datacenter stuff",
       "subject": "Linux Network Services - Fase 2",
       "bewijs": `<div class='space-y-6'>
@@ -4766,7 +4766,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Laravel Application Security Testing",
       "subject": "Application Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -4791,7 +4791,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Laravel Application Security Testing",
       "subject": "Application Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -4816,7 +4816,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Laravel Application Security Testing",
       "subject": "Application Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -4841,7 +4841,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Laravel Application Security Testing",
       "subject": "Application Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -4866,7 +4866,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Laravel Application Security Testing",
       "subject": "Application Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -4889,7 +4889,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Container Escape PoC (Copy Fail) & Framework Mapping",
       "subject": "Network & OS Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -5201,7 +5201,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Endpoint Security Testing & Hardening (CIS & Lynis)",
       "subject": "Network & OS Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -5231,7 +5231,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Erik Thijs: Phishing simulatie naar studenten",
       "subject": "Network & OS Security - Fase 2",
       "bewijs": `<div class='space-y-6'>
@@ -5373,7 +5373,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Kubernetes Traffic Analysis (Kubeshark & eBPF)",
       "subject": "Network & OS Security - Fase 2",
       "bewijs": `<div class='space-y-4'>
@@ -5408,7 +5408,7 @@ const doelstellingen = {
         "CCS"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Alexander",
       "project": "Linux Network Services & Proxmox Firewalling",
       "subject": "Network & OS Security - Fase 2",
       "bewijs": `<div class='space-y-6'>
