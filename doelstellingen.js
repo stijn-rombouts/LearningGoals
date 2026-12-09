@@ -1420,7 +1420,7 @@ const doelstellingen = {
         "ALLES"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Jochen",
       "project": "Stage",
       "subject": "Communication Skills 3 - Fase 3",
       "bewijs": `<div class='space-y-6'>
@@ -1599,7 +1599,7 @@ const doelstellingen = {
         "ALLES"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Jochen",
       "project": "DI4D Study Groups: Data Essentials",
       "subject": "Communication Skills 3 - Fase 3",
       "bewijs": `<div class='space-y-6'>
@@ -2082,7 +2082,7 @@ const doelstellingen = {
         "DI"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Jochen",
       "project": "Arcadekast / Erik Thijs / MPI Oosterlo",
       "subject": "DI",
       "bewijs": `<div class='space-y-6'>
@@ -2302,7 +2302,7 @@ const doelstellingen = {
         "DI"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Jochen",
       "project": "ArubaOS - Tom Bosch / DI Datacenter",
       "subject": "DI",
       "bewijs": `<div class='space-y-6'>
