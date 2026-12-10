@@ -1985,6 +1985,14 @@ const doelstellingen = {
             Ik heb studenten van het <strong>tweede jaar Digital Innovation</strong> begeleid tijdens hun startproject. Voor dit project moesten zij de <strong>Scrum-methodologie</strong> gebruiken om hun project uit te voeren. Door hen hierbij te begeleiden, kon ik mijn kennis van Scrum in een projectcontext inzetten en delen met andere studenten.
           </p>
         </div>
+        <div class='grid grid-cols-1 md:grid-cols-2 gap-4'>
+          <img src='assets/Scrum/scrum-1.jpg' class='w-full rounded-lg border border-gray-200 shadow-sm' alt='Scrum begeleiding startproject 1'>
+          <img src='assets/Scrum/scrum-2.jpg' class='w-full rounded-lg border border-gray-200 shadow-sm' alt='Scrum begeleiding startproject 2'>
+          <img src='assets/Scrum/scrum-3.jpg' class='w-full rounded-lg border border-gray-200 shadow-sm' alt='Scrum begeleiding startproject 3'>
+          <img src='assets/Scrum/scrum-4.jpg' class='w-full rounded-lg border border-gray-200 shadow-sm' alt='Scrum begeleiding startproject 4'>
+          <img src='assets/Scrum/scrum-5.jpg' class='w-full rounded-lg border border-gray-200 shadow-sm' alt='Scrum begeleiding startproject 5'>
+          <img src='assets/Scrum/scrum-6.jpg' class='w-full rounded-lg border border-gray-200 shadow-sm' alt='Scrum begeleiding startproject 6'>
+        </div>
       </div>`
     },
     "5.38 You actively participate and collaborate effectively in a group setting": {
