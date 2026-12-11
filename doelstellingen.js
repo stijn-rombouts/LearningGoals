@@ -1975,7 +1975,7 @@ const doelstellingen = {
         "DI"
       ],
       "status": "d",
-      "verified": "",
+      "verified": "Jochen",
       "project": "Startproject 2DI",
       "subject": "DI",
       "bewijs": `<div class='space-y-6'>
